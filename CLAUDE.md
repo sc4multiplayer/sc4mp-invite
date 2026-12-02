@@ -18,6 +18,15 @@ These come from the project's owner (kegsmr). Follow them in every change, comme
 - **Never merge or close pull requests**, and don't close issues either. The owner does that.
 - **Never change version numbers**, and don't suggest any: not in code, PR titles, branch names, release notes or anywhere else. The owner decides them.
 - **Keep changes small and focused.** Change only what the task needs, and follow the code and file structure that's already there.
+- **Keep it simple.** Pick the simplest solution that works. Don't add options, layers or features nobody asked for.
+- **Keep bug fixes minimal.** Fix the bug and nothing else: no refactors or cleanups alongside it.
+- **Check how the old code handled it first.** Before changing behavior, look at the git history (git log, git blame) to see how it worked
+  before and why. Don't drop something the old code did on purpose.
+- **Share code instead of copying it.** If the code you need already exists, reuse it. If two places need the same code, put it in one
+  place and call it from both.
+- **Follow the existing conventions.** Match the naming, structure and patterns of the code around your change, even if you'd do it differently.
+- **Keep logs and comments short.** One short line is better than a paragraph.
+- **Test visible changes on Windows** and include screenshots in the PR. If you can't run on Windows, say so in the PR.
 - **Style:** tabs for indentation. No inline ifs or ternaries (`a if b else c`, `x ? y : z`): write a plain if/else.
 - **Comments and docstrings** are in plain, simple language with no jargon. They say *why* the code is there, not *what* it does, so anyone can review it. Split long comments into short lines.
 - **Python is 3.8**, the last version that runs on Windows 7. Don't use newer syntax or modules. Don't add an external module without the owner's approval; one that's optional must fail gracefully when it isn't installed (see CONTRIBUTING.md in sc4mp-client).
